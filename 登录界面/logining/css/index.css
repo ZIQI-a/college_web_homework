@@ -1,0 +1,111 @@
+#video-background {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	z-index: -10;
+}
+
+#login-box {
+	background-color: #29272768;
+	border-radius: 13px;
+	text-align: center;
+	margin-left: 1100px;
+	margin-top: 200px;
+	width: 600px;
+	height: 450px;
+	z-index: -10;
+}
+
+#login-box:hover {
+	backdrop-filter: blur(5px);
+	transition: all 0.3s ease;
+	transform: rotateX('180deg') rotateY('180deg');
+}
+
+/* #login-box:hover::after {
+	content: "";
+	 position: absolute; 
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	transition: opacity 0.3s ease;
+	opacity: 0.5;
+}
+
+#login-box:hover::before {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	color: white;
+	font-size: 24px;
+	font-weight: bold;
+	transition: opacity 0.3s ease;
+	opacity: 1;
+} */
+
+/* #login-box:hover::after,
+#login-box:hover::before {
+	opacity: 0;
+} */
+
+
+#login-box h1 {
+	font-family: '隶书';
+	font-size: 75px;
+	font-weight: 200;
+	user-select: none;
+
+	padding-top: 60px;
+	color: #ffffff;
+}
+
+#login-box .input-box {
+	display: flex;
+	margin-left: 130px;
+	margin-top: 50px;
+}
+
+#login-box .input-box input {
+	border: none;
+	background: none;
+	border-bottom: #FFFFFF 1.5px solid;
+	padding: 5px 15px;
+	margin: 0 15px;
+	outline: none;
+	color: #FFFFFF;
+	font-size: 20px;
+	z-index: 10;
+}
+
+#login-box button {
+	line-height: 30px;
+	margin-top: 30px;
+	width: 160px;
+	height: 50px;
+	font-size: 20px;
+	border-radius: 13px;
+	outline: none;
+	border: none;
+	background-image: linear-gradient(120deg, #fedba6 0%, #886563 100%);
+	color: #FFFFFF;
+	transition: background-image 0.9s ease;
+	z-index: 999;
+}
+
+
+#login-box button:hover {
+	background-image: linear-gradient(to top, #54371a 0%, #1c04046e 100%);
+}
+
+.icon {
+	width: 30px;
+	height: 30px;
+	align-items: center;
+}

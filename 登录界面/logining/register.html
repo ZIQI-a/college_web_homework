@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>欢迎回家</title>
+    <link rel="stylesheet" href="./css/comment.css">
+    <link rel="stylesheet" href="./css/register.css">
+    <script src="login.js"></script>
+</head>
+
+<body>
+    <div class="background-1">
+        <div class="bg-2">
+            <div id="login-box">
+                <h1>踏上西游之旅</h1>
+                <div class="input-box">
+                    <img class="icon" src="img/登录.png">
+
+                    <input type="text" id="user" placeholder="输入用户名" />
+                </div>
+                <div class="input-box">
+                    <img class="icon" src="img/密码.png">
+                    <input type="password" id="password" placeholder="输入密码" />
+                </div>
+                <div class="input-box">
+                    <img class="icon" src="img/密码.png">
+                    <input type="password" id="confrim" placeholder="确认密码" />
+                </div>
+                <button id="login" class="login" onclick="zhuce()">确认注册</button>
+                <button id="login" class="login" onclick="backup()">返回登录页面</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    const zhuce = () => {
+        var user1 = document.getElementById("user").value;
+        var psw1 = document.getElementById("password").value;
+        var confrim = document.getElementById("confrim").value;
+
+        if (user1 === "" || psw1 === "" || confrim === "") {
+            alert("不能有任何一项为空~");
+            return;
+        } else if (user1.length < 6 || user1.length > 20 || psw1.length < 6 || psw1.length > 20) {
+            alert("用户名和密码长度必须在6到20个字符之间~")
+            return;
+        } else if (psw1 !== confrim) {
+            alert("两次密码输入不一致,请重新输入")
+            return;
+        }
+
+        user.push({
+            username: user1,
+            password: psw1
+        });
+        console.log(user)
+        alert("注册成功,请登录~")
+        window.location.href = "./index.html";
+    }
+
+
+    // 返回登录页面
+    const backup = () => {
+        window.location.href = "./index.html"
+    }
+</script>
+
+</html>

@@ -1,0 +1,92 @@
+body {
+    background-color: #000;
+    background: url(../img/img_bg.png);
+}
+
+.background-1 {
+    position: relative;
+    background: url(../img/img_bg_introduce_2_b.png) no-repeat;
+    background-size: 100%;
+    background-position: 60%;
+    height: 80vh;
+}
+
+.background-1 .bg-2 {
+    right: 0;
+    width: 100rem;
+    height: 54rem;
+    background: url(../img/img_bg_introduce_2_a.png) no-repeat;
+    background-size: 100%;
+    background-position: 50%;
+}
+
+#login-box {
+    background-color: #29272768;
+    border-radius: 13px;
+    text-align: center;
+    margin-left: 60rem;
+    width: 40rem;
+    height: 44rem;
+    z-index: -10;
+}
+
+#login-box:hover {
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+    transform: rotateX('180deg') rotateY('180deg');
+}
+
+#login-box h1 {
+    font-family: '隶书';
+    font-size: 75px;
+    font-weight: 200;
+
+    padding-top: 60px;
+    color: #ffffff;
+    user-select: none;
+}
+
+#login-box .input-box {
+    display: flex;
+    margin-left: 130px;
+    margin-top: 50px;
+}
+
+#login-box .input-box input {
+    border: none;
+    background: none;
+    border-bottom: #FFFFFF 1.5px solid;
+    padding: 5px 15px;
+    margin: 0 15px;
+    outline: none;
+    color: #FFFFFF;
+    font-size: 20px;
+    z-index: 10;
+}
+
+#login-box button {
+    line-height: 30px;
+    margin-top: 50px;
+    margin-right: 1rem;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 13px;
+    outline: none;
+    border: none;
+    background-image: linear-gradient(120deg, #fedba6 0%, #886563 100%);
+    color: #FFFFFF;
+    transition: background-image 0.9s ease;
+    z-index: 999;
+}
+
+
+#login-box button:hover {
+    background-image: linear-gradient(to top, #54371a 0%, #1c04046e 100%);
+}
+
+.icon {
+    width: 30px;
+    height: 30px;
+    align-items: center;
+}

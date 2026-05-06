@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="keywords" content="黑神话悟空,黑神话,游戏科学,Black Myth WuKong,Black Myth,WuKong,Game Science,黑悟空">
+	<title>《黑神话：悟空》——西游题材·单机·动作·角色扮演游戏</title>
+	<link rel="stylesheet" type="text/css" href="./css/index.css" />
+	<link rel="stylesheet" type="text/css" href="./css/iconfont.css" />
+	<link rel="stylesheet" href="./css/comment.css">
+	<script src="login.js"></script>
+</head>
+
+<body>
+	<video id="video-background" autoplay loop muted>
+		<source src="img/background-video.mp4" type="video/mp4">
+		<source src="img/video_WebTitle_batch1.webm" type="video/webm">
+	</video>
+	<div id="login-box">
+		<h1>欢迎天命人</h1>
+		<div class="input-box">
+			<img class="icon" src="img/登录.png">
+
+			<input type="text" id="user" placeholder="用户名" />
+		</div>
+		<div class="input-box">
+			<img class="icon" src="img/密码.png">
+			<input type="password" id="password" placeholder="密码" />
+		</div>
+		<button id="login" class="login">登录</button>
+		<button id="register" class="register" onclick="onRegister()">注册</button>
+	</div>
+
+</body>
+<script>
+
+	document.getElementById("login").addEventListener("click",
+		function () {
+			var user1 = document.getElementById("user").value;
+			var psw = document.getElementById("password").value;
+			if (user1 === "" || psw === "") {
+				alert("账号或密码不能为空!!!")
+			} else if (user1.length < 6 || user1.length > 20 || psw.length < 6 || psw.length > 20) {
+				alert("用户名和密码长度必须在6到20个字符之间~");
+			} else {
+				for (var i = 0; i < user.length; ++i) {
+					if (user[i].username === user1 && user[i].password === psw) {
+						alert("登录成功")
+						window.location.href = "../dist/index.html";
+						return;
+					}
+				}
+				alert("账号或密码错误,请重新输入!!!")
+			}
+
+		}
+	);
+	// 用户按下回车相当于点击登录按钮
+	document.addEventListener("keydown",
+		function (event) {
+			if (event.key === "Enter") {
+				event.preventDefault();// 阻止默认的回车键行为
+				document.getElementById("login").click();// 触发登录按钮的点击事件
+			}
+
+		}
+	)
+	// 按下登录按钮跳转到登录界面
+	const onRegister = () => {
+		window.location.href = "./register.html";
+	}
+
+</script>
+
+</html>
